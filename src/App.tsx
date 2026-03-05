@@ -1,4 +1,4 @@
-import { useState, useEffect, useRef } from 'react';
+import { useEffect, useRef } from 'react';
 import { motion, type Variants } from 'framer-motion';
 import { BentoCard } from './components/BentoCard';
 import { Header } from './components/Header';
